@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Data Mahasiswa</title>
+</head>
+<body>
+
+<h2>Data Mahasiswa</h2>
+
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>Nama</th>
+        <th>Jurusan</th>
+    </tr>
+
+    {% for m in data %}
+    <tr>
+        <td>{{ m.id }}</td>
+        <td>{{ m.nama }}</td>
+        <td>{{ m.jurusan }}</td>
+    </tr>
+    {% endfor %}
+</table>
+
+</body>
+</html>
