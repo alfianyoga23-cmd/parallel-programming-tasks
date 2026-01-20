@@ -1,0 +1,5 @@
+flask
+dask[dataframe]
+sqlalchemy
+pandas
+pyarrow
